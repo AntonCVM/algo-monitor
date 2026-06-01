@@ -1,0 +1,13 @@
+# Nix / direnv
+.direnv/
+result
+
+# Python
+__pycache__/
+*.pyc
+
+# Credentials (never commit)
+.env
+
+# Data cache
+data/
